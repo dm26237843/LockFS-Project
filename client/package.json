@@ -1,0 +1,14 @@
+{
+  "name": "lockfs-client",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "fsclient": "cli.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "node-fetch": "^3.3.2",
+    "ws": "^8.17.1",
+    "nanoid": "^5.0.7"
+  }
+}
